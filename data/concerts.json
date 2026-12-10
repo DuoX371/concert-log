@@ -1,0 +1,402 @@
+{
+  "concerts": [
+    {
+      "date": "2022-11-27",
+      "name": "AFA Singapore 2022 — I Love Anisong",
+      "artists": [
+        "D4DJ",
+        "Junna",
+        "May'n",
+        "nanawoakari",
+        "NHOT BOT",
+        "Strawberry Prince",
+        "Yuka Nagase"
+      ],
+      "venue": "Suntec Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://2022.animefestival.asia/afa-night",
+      "poster": "/posters/afa-2022.jpg",
+      "favouritePerformers": [
+        "Junna",
+        "nanawoakari"
+      ]
+    },
+    {
+      "date": "2023-11-24",
+      "name": "AFA Singapore 2023 — AFA x I Love Anisong",
+      "artists": [
+        "ASTERISM",
+        "Liyuu",
+        "NANO",
+        "May'n",
+        "Survive Said The Prophet",
+        "Tatsuya Kitani"
+      ],
+      "venue": "Suntec Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://animefestival.asia/afa23/concert/",
+      "poster": "/posters/afa-2023-anisong.jpg",
+      "favouritePerformers": [
+        "Tatsuya Kitani"
+      ]
+    },
+    {
+      "date": "2023-11-26",
+      "name": "AFA Singapore 2023 — AFA x SACRA MUSIC FES.",
+      "artists": [
+        "FLOW",
+        "ASCA",
+        "halca",
+        "spira spica",
+        "Nami Tamaki"
+      ],
+      "venue": "Suntec Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://animefestival.asia/afa23/concert/",
+      "poster": "/posters/afa-2023-sacra.jpg"
+    },
+    {
+      "date": "2023-12-24",
+      "name": "Comic Fiesta 2023 — ASCA x spira spica from SACRA MUSIC Live Stage in Malaysia",
+      "artists": [
+        "ASCA",
+        "spira spica"
+      ],
+      "venue": "Coffy Stage @ Plenary Hall, KLCC",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://comicfiesta.org/sacra-music",
+      "poster": "/posters/cf-2023-sacra.jpg"
+    },
+    {
+      "date": "2024-01-14",
+      "name": "ASIA TOUR 2023-2024 YOASOBI LIVE IN KUALA LUMPUR",
+      "artists": [
+        "YOASOBI"
+      ],
+      "favourite": "super",
+      "venue": "Zepp Kuala Lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://bandwagon.asia/articles/yoasobi-announce-2024-asia-tour-shows-in-singapore-kuala-lumpur-and-jakarta-confirmed-sozo-j-pop-concert-tickets-intour-pk-entertainment",
+      "poster": "/posters/yoasobi-2024.jpg",
+      "superFavouritePerformers": [
+        "YOASOBI"
+      ]
+    },
+    {
+      "date": "2024-02-21",
+      "name": "Ado THE FIRST WORLD TOUR “Wish”",
+      "artists": [
+        "Ado"
+      ],
+      "favourite": true,
+      "venue": "Mega Star Arena",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://sp.universal-music.co.jp/ado/wish/",
+      "poster": "/posters/ado-2024.jpg",
+      "superFavouritePerformers": [
+        "Ado"
+      ]
+    },
+    {
+      "date": "2024-04-27",
+      "name": "Anime Fest+ 2024",
+      "artists": [
+        "sajou no hana"
+      ],
+      "venue": "Tropicana Gardens Mall Convention Centre",
+      "city": "Petaling Jaya",
+      "country": "Malaysia",
+      "url": "https://comicfiesta.org/af24",
+      "poster": "/posters/animefest-2024-sajou.jpg"
+    },
+    {
+      "date": "2024-08-25",
+      "name": "AniManGaki 2024",
+      "artists": [
+        "Luna Haruna"
+      ],
+      "venue": "MIECC (Mines International Exhibition & Convention Centre)",
+      "city": "Seri Kembangan",
+      "country": "Malaysia",
+      "url": "https://www.animangaki.com/animangaki-2024/official-guests-2024/#haruna-luna",
+      "poster": "/posters/animangaki-2024-luna.jpg"
+    },
+    {
+      "date": "2024-09-15",
+      "name": "LEVEL UP PLAY 2024",
+      "artists": [
+        "Mayu Maeshima"
+      ],
+      "venue": "Kuala Lumpur Convention Centre (KLCC)",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://www.gamerbraves.com/japanese-singer-mayu-maeshima-to-perform-at-level-up-play-in-malaysia/",
+      "poster": "/posters/levelup-2024-mayu.jpg"
+    },
+    {
+      "date": "2024-12-22",
+      "name": "Comic Fiesta 2024 — Suzuki Konomi and MYTH & ROID's Special Live Performance",
+      "artists": [
+        "Konomi Suzuki",
+        "MYTH & ROID"
+      ],
+      "venue": "Plenary Hall, KLCC",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://www.jfkl.org.my/events/suzukikomomi-mythroid-cf24/",
+      "poster": "/posters/cf-2024-konomyth.jpg",
+      "superFavouritePerformers": [
+        "Konomi Suzuki"
+      ],
+      "favouritePerformers": [
+        "MYTH & ROID"
+      ],
+      "favourite": true
+    },
+    {
+      "date": "2025-04-19",
+      "name": "Anime Fest+ 2025",
+      "artists": [
+        "halca"
+      ],
+      "venue": "IOI Mall Damansara",
+      "city": "Petaling Jaya",
+      "country": "Malaysia",
+      "url": "https://thebeat.asia/kuala-lumpur/the-list/events/anime-fest-2025",
+      "poster": "/posters/animefest-2025-halca.jpg"
+    },
+    {
+      "date": "2025-04-20",
+      "name": "Anime Fest+ 2025",
+      "artists": [
+        "TRUE"
+      ],
+      "favourite": true,
+      "venue": "IOI Mall Damansara",
+      "city": "Petaling Jaya",
+      "country": "Malaysia",
+      "url": "https://thebeat.asia/kuala-lumpur/the-list/events/anime-fest-2025",
+      "poster": "/posters/animefest-2025-true.jpg",
+      "superFavouritePerformers": [
+        "TRUE"
+      ]
+    },
+    {
+      "date": "2025-04-26",
+      "name": "CENTRAL Music & Entertainment Festival 2025 Kuala Lumpur",
+      "artists": [
+        "ATARASHII GAKKO!",
+        "Tatsuya Kitani",
+        "Creepy Nuts"
+      ],
+      "venue": "Zepp Kuala Lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://ime.bigtix.io/e/CNTRL426",
+      "poster": "/posters/central-2025.jpg",
+      "favouritePerformers": [
+        "Tatsuya Kitani"
+      ]
+    },
+    {
+      "date": "2025-08-09",
+      "name": "JCOS Club ACG Matsuri 2025",
+      "artists": [
+        "ZAQ",
+        "NOWLU"
+      ],
+      "favourite": true,
+      "venue": "Main Atrium, LaLaport BBCC",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "poster": "/posters/acg-matsuri-2025.jpg",
+      "url": "https://www.facebook.com/bnmlenglish/posts/-zaq-nowlu-opening-act-will-take-the-stage-at-acg-matsuri-2025-day-1-august-9don/1313184690809143/",
+      "superFavouritePerformers": [
+        "ZAQ"
+      ]
+    },
+    {
+      "date": "2025-08-22",
+      "name": "AniManGaki 2025",
+      "artists": [
+        "ChouCho"
+      ],
+      "venue": "MIECC (Mines International Exhibition & Convention Centre)",
+      "city": "Seri Kembangan",
+      "country": "Malaysia",
+      "poster": "/posters/animangaki-2025-choucho.jpg",
+      "url": "https://www.animangaki.com/animangaki-2025/official-guests-2025/"
+    },
+    {
+      "date": "2025-09-13",
+      "name": "Cos-Mic 2025 — Bandai Namco Music Live Festival",
+      "artists": [
+        "HΔG",
+        "mekakushe",
+        "NOWLU",
+        "nano.RIPE",
+        "Kumano BearTrice"
+      ],
+      "venue": "Sunway Pyramid Convention Centre",
+      "city": "Subang Jaya",
+      "country": "Malaysia",
+      "url": "https://www.cos-mic.com/",
+      "poster": "/posters/cosmic-2025-bandai.jpg"
+    },
+    {
+      "date": "2025-11-22",
+      "name": "MIKU EXPO 2025 ASIA — Kuala Lumpur",
+      "artists": [
+        "Hatsune Miku"
+      ],
+      "venue": "Idea Live Arena KL",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://mikuexpo.com/asia2025/",
+      "poster": "/posters/miku-expo-2025.jpg",
+      "favouritePerformers": [
+        "Hatsune Miku"
+      ],
+      "favourite": true
+    },
+    {
+      "date": "2025-12-21",
+      "name": "Comic Fiesta 2025 Night Jam",
+      "artists": [
+        "ClariS",
+        "Machico"
+      ],
+      "venue": "Kuala Lumpur Convention Centre (KLCC)",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://comicfiesta.org/cf25-nightjam",
+      "note": "DAOKO was scheduled but couldn't attend due to health issues.",
+      "poster": "/posters/cf-2025-nightjam.jpg"
+    },
+    {
+      "date": "2025-10-26",
+      "name": "7th Kyoto Animation Fan Appreciation Event — 京アニのセカイ展",
+      "artists": [
+        "TRUE"
+      ],
+      "venue": "Miyako Messe",
+      "city": "Kyoto",
+      "country": "Japan",
+      "url": "https://kyoani-event.com/",
+      "poster": "/posters/kyoani-2025.jpg"
+    },
+    {
+      "date": "2026-04-17",
+      "name": "ZUTOMAYO INTENSE II「坐・ZOMBIE CRAB LABO」",
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "favourite": true,
+      "venue": "The Star Theatre",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://zutomayo.net/intense2/",
+      "poster": "/posters/zutomayo-2026.jpg",
+      "favouritePerformers": [
+        "ZUTOMAYO"
+      ]
+    },
+    {
+      "date": "2026-04-19",
+      "name": "Anime Fest+ 2026",
+      "artists": [
+        "KIHOW (MYTH & ROID)"
+      ],
+      "venue": "Sunway Pyramid Convention Centre",
+      "city": "Subang Jaya",
+      "country": "Malaysia",
+      "url": "https://comicfiesta.org/af26",
+      "poster": "/posters/animefest-2026-kihow.jpg"
+    },
+    {
+      "date": "2026-07-24",
+      "name": "TRUE Live Tour PLAY! vol.3 -乱舞-",
+      "artists": [
+        "TRUE"
+      ],
+      "venue": "Bentley Music Auditorium",
+      "city": "Petaling Jaya",
+      "country": "Malaysia",
+      "favourite": "super",
+      "url": "https://www.cloudjoi.com/shows/6265-true-live-tour-play-vol3-ranbu-in-malaysia",
+      "poster": "/posters/true-ranbu-2026.jpg",
+      "superFavouritePerformers": [
+        "TRUE"
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "name": "AniManGaki 2026",
+      "artists": [
+        "KOTOKO"
+      ],
+      "venue": "MIECC (Mines International Exhibition & Convention Centre)",
+      "city": "Seri Kembangan",
+      "country": "Malaysia",
+      "url": "https://www.animangaki.com/animangaki-2026/official-guests-2026/",
+      "poster": "/posters/animangaki-2026-kotoko.jpg"
+    },
+    {
+      "date": "2026-10-17",
+      "name": "The Very Last Anime Fest! of 2026",
+      "artists": [
+        "sajou no hana"
+      ],
+      "venue": "LaLaport BBCC",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "url": "https://www.facebook.com/ComicFiesta/posts/sana-the-vocalist-of-sajou-no-hana-returns-to-malaysia-at-anime-fest-lalaport-bb/1517243110435892/",
+      "poster": "/posters/animefest-2026-lalaport-sajou.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "AFA Singapore 2026 — HoneyWorks Vocal All Stars & AFA VOCALOID NIGHT",
+      "artists": [
+        "HoneyWorks",
+        "kz (livetune)",
+        "Hachioji-P",
+        "TeddyLoid",
+        "jon-YAKITORY",
+        "picco"
+      ],
+      "favourite": true,
+      "venue": "Suntec Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "url": "https://animefestival.asia/afasg26/concert/",
+      "poster": "/posters/afa-2026-sunday.jpg",
+      "superFavouritePerformers": [
+        "HoneyWorks"
+      ],
+      "favouritePerformers": [
+        "kz (livetune)"
+      ]
+    }
+  ],
+  "wishlist": [
+    "ZAQ",
+    "HoneyWorks",
+    "BUMP OF CHICKEN",
+    "TrySail",
+    "Yorushika",
+    "Ryokuoushoku Shakai",
+    "Official HIGE DANdism",
+    "Minori Chihara",
+    "Sangatsu no Phantasia",
+    "GARNiDELiA"
+  ],
+  "inMemory": [
+    "Sayuri"
+  ]
+}
