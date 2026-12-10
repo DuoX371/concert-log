@@ -79,23 +79,10 @@ h2 span { color: var(--muted); font-size: 0.75rem; font-weight: normal; text-tra
 .legend li::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--c); margin-right: 6px; }
 .legend b { color: var(--ink); }
 
-/* favourites: soft pink aura that gently breathes */
-.ticket.fav { --pink: #ff7ab6; box-shadow: 0 0 0 1px #ff7ab666, 0 0 18px #ff7ab655, 0 0 42px #ff7ab62a;
-              animation: aura 3.5s ease-in-out infinite; }
-@keyframes aura {
-  50% { box-shadow: 0 0 0 1px #ff7ab699, 0 0 26px #ff7ab677, 0 0 60px #ff7ab63a; }
-}
-@media (prefers-reduced-motion: reduce) { .ticket.fav { animation: none; } }
 .artists li.fav { color: #ff7ab6; border-color: #ff7ab6; box-shadow: 0 0 10px #ff7ab655; text-shadow: 0 0 6px #ff7ab666; }
 
 /* super favourites: gold */
-.ticket.super { --gold: #ffcc4d; box-shadow: 0 0 0 1px #ffcc4d88, 0 0 20px #ffcc4d55, 0 0 48px #ffcc4d2e;
-                animation: gold-aura 3.5s ease-in-out infinite; }
-@keyframes gold-aura {
-  50% { box-shadow: 0 0 0 1px #ffcc4dbb, 0 0 30px #ffcc4d88, 0 0 70px #ffcc4d40; }
-}
 .artists li.super { color: #ffcc4d; border-color: #ffcc4d; font-weight: 700; box-shadow: 0 0 12px #ffcc4d66; text-shadow: 0 0 6px #ffcc4d88; }
-@media (prefers-reduced-motion: reduce) { .ticket.super { animation: none; } }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* favourite markers: icon on the stub, tinted ticket, coloured edge + title (on top of the aura) */
@@ -116,3 +103,11 @@ h2 span { color: var(--muted); font-size: 0.75rem; font-weight: normal; text-tra
 .filter .f-super { --fx: #ffcc4d; }
 .filter .f-fav, .filter .f-super { border-color: var(--fx); color: var(--fx); }
 .filter .f-fav[aria-pressed="true"], .filter .f-super[aria-pressed="true"] { background: var(--fx); color: var(--paper); box-shadow: 0 0 14px color-mix(in srgb, var(--fx) 50%, transparent); }
+.ticket.fav::before, .ticket.super::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--fx) 60%, transparent), 0 0 26px color-mix(in srgb, var(--fx) 45%, transparent),
+              0 0 60px color-mix(in srgb, var(--fx) 22%, transparent);
+  opacity: .55; will-change: opacity; animation: aura 3.5s ease-in-out infinite;
+}
+@keyframes aura { 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ticket.fav::before, .ticket.super::before { animation: none; opacity: .8; } }
